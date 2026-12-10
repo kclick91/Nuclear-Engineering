@@ -40,8 +40,19 @@
     - [Summary Table](#112-summary-table)
     - [The Twelve Innovations](#113-the-twelve-innovations)
     - [Reading the Results](#114-reading-the-results)
-12. [Where to Go Next](#12-where-to-go-next)
-13. [Sources](#13-sources)
+12. [Ten Short Stories: Learning Nuclear Engineering Through Narrative](#12-ten-short-stories-learning-nuclear-engineering-through-narrative)
+    - [The Size of an Eraser](#121-the-size-of-an-eraser)
+    - [Six Hours](#122-six-hours)
+    - [Twenty Collisions](#123-twenty-collisions)
+    - [A Tenth of a Second](#124-a-tenth-of-a-second)
+    - [The Xenon Pit](#125-the-xenon-pit)
+    - [Seventy-Two Hours](#126-seventy-two-hours)
+    - [The Flash](#127-the-flash)
+    - [Four Hundred Meters Down](#128-four-hundred-meters-down)
+    - [The Hundred-Million-Degree Problem](#129-the-hundred-million-degree-problem)
+    - [Unit Two](#1210-unit-two)
+13. [Where to Go Next](#13-where-to-go-next)
+14. [Sources](#14-sources)
 
 ---
 
@@ -847,7 +858,310 @@ Sorted from nearest and easiest to most distant and difficult.
 
 ---
 
-## 12. Where to Go Next
+## 12. Ten Short Stories: Learning Nuclear Engineering Through Narrative
+
+> **A note on these stories:** The stories in this section are **works of fiction**. The characters, plants, laboratories, towns, and events are invented, and any resemblance to real people or places is coincidental. The **science, however, is real and accurate**: the physical principles, the engineering concepts, and the approximate numbers in each story reflect established nuclear science and engineering, the same material covered in Sections 1 through 11. Where a story simplifies something to keep the narrative moving, the "Science behind the story" notes say so. Each story is tagged with the sections of this guide it connects to, so you can read the story first and the technical explanation second, or the other way around.
+
+---
+
+### 12.1 The Size of an Eraser
+
+*Connects to: Level 1 and Level 2 (Section 1), Section 3.1*
+
+Mina was nine, and she had one question for the tour guide: where was the smoke?
+
+The class stood in a visitor center at the foot of two enormous concrete towers. The guide, a woman named Ruth with a lanyard full of badges, held up a small plastic case. Inside sat a gray ceramic cylinder no bigger than the tip of Mina's finger.
+
+"This is a fuel pellet," Ruth said. "Over its time in the reactor, this one pellet releases about as much energy as a ton of coal."
+
+Mina squinted. "Then where's the smoke?"
+
+"There isn't any, because nothing is burning. Fire rearranges the outside of atoms. In here, uranium nuclei split apart, and the heat comes from inside the atoms themselves. We use that heat to boil water."
+
+"Just to boil water?" said Mina's grandfather, who had spent thirty years as a pipefitter at a coal plant and had been quiet all morning.
+
+"Just to boil water," Ruth agreed. "The steam spins a turbine, the turbine spins a generator, and the generator makes electricity."
+
+He laughed, a short, surprised laugh. "So it's a kettle."
+
+"It's the most carefully engineered kettle in the world."
+
+On the bus home, Mina drew it in her notebook: a pellet, a wavy line for steam, a spinning wheel, a lightbulb. Underneath she wrote in block letters: *SAME KETTLE. DIFFERENT FIRE.*
+
+Her grandfather read it over her shoulder and nodded slowly. "That's the best summary I've heard," he said, "and I worked next to one for thirty years."
+
+**Science behind the story:**
+- A typical fuel pellet is a small ceramic cylinder of uranium dioxide, roughly a centimeter across. Over its life in a reactor, it releases energy comparable to a ton of coal, a commonly cited comparison from the U.S. Department of Energy.
+- Chemical burning changes how electrons are arranged, while fission changes the nucleus, which is why the energy per kilogram is millions of times greater (Level 3).
+- A pressurized-water or boiling-water plant makes electricity with a Rankine steam cycle: heat boils water, steam spins a turbine, and the turbine drives a generator (Level 1 and Level 7).
+
+---
+
+### 12.2 Six Hours
+
+*Connects to: Level 2 (half-life), Level 5 (research reactors), Section 5 (medical uses)*
+
+At 6:40 a.m., Dani checked the clock for the fifth time. The delivery was late.
+
+Dani was the radiopharmacy technician at a regional hospital, and by 8:00 there were fourteen patients scheduled for scans: hearts, bones, and a few thyroids. Every one of them needed an injection of technetium-99m, a radioactive tracer that lights up tissue in a gamma camera.
+
+The courier arrived at 7:15 with a lead-shielded container. Inside was a generator, a column holding molybdenum-99. As the molybdenum slowly decays, it produces technetium-99m, which Dani could "milk" from the column with saline, like drawing water from a well that refills itself.
+
+The problem was the molybdenum. It came from a research reactor hundreds of miles away that had been shut down for maintenance, and the supply chain had been tight for days. Molybdenum-99 has a half-life of about 66 hours, so it cannot be stockpiled for long. The technetium-99m it produces has a half-life of only six hours. A dose drawn at 7:30 would be half as strong by 1:30 and a quarter as strong by 7:30 that evening.
+
+"So we schedule by the clock," Dani told a nervous new colleague. "Every dose has an expiry that physics sets, not us."
+
+By afternoon, the last patient had been scanned. A cardiologist's image on the monitor showed a bright, clean heart, and a diagnosis that would not have been possible without a reactor, a half-life, and a courier who was only thirty-five minutes late.
+
+**Science behind the story:**
+- Technetium-99m has a half-life of about 6 hours and emits a 140 keV gamma ray, which is well suited to imaging. It is used in tens of millions of procedures worldwide each year.
+- It is produced by the decay of molybdenum-99 (half-life about 66 hours) in a generator. Molybdenum-99 is mainly made by fissioning uranium targets in a small number of research reactors around the world.
+- After one half-life, half of the activity remains; after two, a quarter; after four (24 hours), about 6%. Because of this, medical isotopes must be made and delivered on a tight schedule (Level 2, half-life).
+
+---
+
+### 12.3 Twenty Collisions
+
+*Connects to: Level 3 and Level 6 (moderation, cross sections, the chain reaction)*
+
+I was born in a flash, 2 million electron-volts of energy and no patience.
+
+Another neutron and I had come out of the same splitting nucleus, flung in opposite directions. I sped through the fuel, through the thin metal cladding, and into the water.
+
+Here is the trouble. Uranium-235 barely notices me when I move this fast. To a nucleus, my chance of causing a fission at this speed is tiny, about one barn, a unit of target area so small it is named after the phrase "as big as a barn." I needed to slow down.
+
+The water was full of hydrogen nuclei, and a hydrogen nucleus has almost exactly my mass. Hitting something your own size is the best way to lose energy, like one billiard ball striking another. I bounced off one, then another. Each collision cost me about half my energy. After roughly eighteen of them, I was drifting at the speed of thermal motion, about a fortieth of an electron-volt.
+
+On the way down, I had to avoid a field of dangerous energies, narrow bands where uranium-238 swallows neutrons whole. I was lucky. I slipped past them.
+
+At last I found a uranium-235 nucleus. At my new low speed, it looked enormous, hundreds of barns across. I was absorbed. The nucleus shuddered, stretched, and split, and two or three new neutrons, still fast and impatient, sped away from the wreckage.
+
+One would be needed to keep the chain going. On average, exactly one would do it.
+
+**Science behind the story:**
+- Fission neutrons are born with an average energy of about 2 MeV. In a water-moderated reactor, they slow to thermal energies (about 0.025 eV) mainly through collisions with hydrogen, taking on the order of 18 collisions.
+- The fission cross section of uranium-235 is about one barn for fast neutrons and hundreds of barns for thermal neutrons, which is why thermal reactors use moderators (Levels 3 and 6).
+- Uranium-238 has strong absorption resonances at certain energies, so the probability of slowing down without being captured is the "resonance escape probability" (p) in the six-factor formula.
+- Each U-235 fission releases about 2.4 neutrons on average. A steady chain reaction requires, on average, one of them to cause another fission (k = 1).
+
+---
+
+### 12.4 A Tenth of a Second
+
+*Connects to: Level 6 (delayed neutrons, reactivity, point kinetics)*
+
+"Pull the rod," said Ines. "Slowly."
+
+Pavel's hand trembled slightly on the simulator's control. It was his first week of operator training, and the screen in front of him showed a reactor at near-critical, its neutron count creeping upward in a gentle curve.
+
+He nudged the control rod out a notch. The power began to rise, but not like a firework. It rose like a tide, over minutes.
+
+"Why is it so slow?" he asked. "Each fission cycle takes a fraction of a millisecond. The power should be exploding."
+
+Ines smiled the smile of an instructor who had been waiting for exactly this question. "If every neutron came out instantly, you'd be right. The neutron population could multiply thousands of times a second, and no human or machine could control it. But a small fraction of neutrons, under one percent for uranium-235, aren't born in the fission itself. They're emitted later, from fission fragments that decay seconds to nearly a minute afterward."
+
+"Delayed neutrons."
+
+"They're the reason this job is possible. When you add a little reactivity, you're adding less than the delayed fraction, so the chain reaction has to wait for those late arrivals. On average, the effective neutron generation time stretches from a small fraction of a millisecond to about a tenth of a second. That's slow enough for you, the control system, and the physics to keep up."
+
+Pavel watched the curve rise steadily and stopped the rod. The power leveled off.
+
+"What if I'd pulled it out far enough that I didn't need them?"
+
+Ines's smile faded. "Then you'd be 'prompt critical,' and the reactor would answer you in milliseconds. That's why nobody is allowed to find out on a real one. Now, put the rod back."
+
+**Science behind the story:**
+- About 0.65% of neutrons from U-235 fission are delayed (the fraction β ≈ 0.0065), emitted by decaying fission products called precursors with half-lives from a fraction of a second to about a minute.
+- The prompt neutron lifetime is very short (on the order of 10⁻⁵ to 10⁻⁴ seconds in a light-water reactor). Delayed neutrons raise the effective average to roughly a tenth of a second, which is what makes the reactor controllable. This is described by the point kinetics equations in Level 6.
+- If reactivity exceeded β, the chain reaction could sustain itself on prompt neutrons alone ("prompt critical"), and power would rise extremely quickly. Reactor protection systems and design features are built to prevent this.
+
+---
+
+### 12.5 The Xenon Pit
+
+*Connects to: Level 6 (fission product poisons, burnup), Section 9.2 (history)*
+
+The reactor tripped at 10:07 p.m. on a Tuesday, from a failed pump signal and nothing worse. Everything worked as designed. The rods dropped, the chain reaction stopped, and the crew did what the procedures said: confirm cooling, confirm the plant was stable, and diagnose the fault.
+
+By 1:30 a.m., the pump was fixed. Shift supervisor Marguerite wanted the unit back on the grid by morning.
+
+"Rods out," she said. "Let's bring it back to critical."
+
+The operator withdrew the control rods in careful steps, past the point where the reactor should have gone critical. He kept going. The count rate didn't budge.
+
+"Bank's nearly out," he said. "It won't come up."
+
+Marguerite stared at the instruments, then at the clock, then at the plant chemistry log. "Xenon," she said quietly.
+
+During operation, the reactor's fuel produces iodine-135, which decays into xenon-135. At full power, neutrons destroy the xenon as fast as it forms. But after a shutdown, the neutrons vanish while the iodine keeps decaying, and xenon-135 piles up. Xenon-135 is the most powerful neutron absorber known, with a cross section of roughly two and a half million barns. About ten hours after the trip, the xenon level would peak, soaking up so many neutrons that no amount of rod withdrawal could restart the reactor.
+
+"How long?" asked the operator.
+
+"Xenon-135 has a half-life of about nine hours. We wait it out. A day, maybe a day and a half." She sighed. "The plant isn't broken. We're just in the pit."
+
+The unit restarted two evenings later. In the log, Marguerite wrote one line under the heading *Lessons*: *Respect the iodine.*
+
+**Science behind the story:**
+- Xenon-135 is produced directly in a small fraction of fissions and mostly by decay of iodine-135 (half-life about 6.6 hours). It has an enormous thermal neutron absorption cross section, around 2.6 million barns, and a half-life of about 9.2 hours.
+- After a shutdown or a large power reduction, xenon-135 concentration rises for roughly 8 to 11 hours before decaying, which can temporarily prevent restart. This period is sometimes called the "xenon pit" or "xenon dead time." Xenon was first understood as a major factor in the early Hanford production reactors in the 1940s.
+- Whether a restart is possible depends on how much excess reactivity is available, which is lower late in the fuel cycle (burnup).
+
+---
+
+### 12.6 Seventy-Two Hours
+
+*Connects to: Level 4, Level 8 (decay heat, defense in depth, passive safety)*
+
+The storm took the power lines first and then the substation. At the Harbor Point plant, the screens in the control room flickered and held on battery backup. The reactor had already shut down automatically, its control rods fully inserted, the chain reaction ended in seconds.
+
+"Unit Two is on loss of offsite power," announced Teodor, the shift manager. "All rods in. Passive systems aligned."
+
+A trainee named Alma looked around. The room was calm. "What do I do?"
+
+"Nothing, for now. Watch."
+
+The reactor was off, but the fuel was not cold. In the moments after shutdown, the fuel still produced about 6 percent of its former power as heat, from radioactive decay of fission products. At the plant's size, that was a heat output as large as a small power station. An hour later it would fall to about 1 percent, still tens of megawatts, and it would keep falling, but never to zero right away.
+
+In an older design, that heat would depend on pumps and electric power. Here, a large tank of water sat high above the reactor. Valves opened. Gravity pulled cool water down into the core. Steam rose, touched the cold steel shell of the containment building, condensed, and ran back down in a loop that needed no pumps, no diesel generators, and no one to turn a valve. Natural convection and gravity did the work.
+
+By morning, the storm had passed. Decay heat had dropped to a fraction of one percent, and the passive systems were still carrying it away. The design assumed nobody would need to touch anything for 72 hours.
+
+"It's strange," said Alma. "I keep waiting for something to happen."
+
+"That," said Teodor, "is what good engineering feels like."
+
+**Science behind the story:**
+- Immediately after shutdown, decay heat is roughly 6 to 7% of full thermal power. It falls to about 1% after an hour and to well under 1% after a day. The approximate pattern follows the Way–Wigner relationship, and it is why cooling must continue after the chain reaction stops (Level 4 and Level 8).
+- Some Generation III+ designs, such as the AP1000, use gravity-fed water tanks, natural circulation, and passive containment cooling that are designed to keep the plant safe for 72 hours without AC power or operator action.
+- Loss of power and cooling was the central challenge in the 2011 Fukushima Daiichi accident, which is why passive safety and "defense in depth" became design priorities.
+- The Harbor Point plant and its characters are fictional.
+
+---
+
+### 12.7 The Flash
+
+*Connects to: Level 6 (temperature feedback), Section 5 (education), Section 9 (university research reactors)*
+
+The professor never called it "an experiment." She called it a "demonstration," as though the reactor were a magician and the students an audience.
+
+Eight undergraduates stood on the platform above the university's research reactor, a pool of clear water with the core glowing a faint blue at the bottom. The blue was Cherenkov light: charged particles moving through water faster than light does in water, like a sonic boom for light.
+
+"This reactor is a small one," said Professor Idowu. "In the next few seconds, we will do something a power reactor must never do. We will make it produce a very large amount of power, very briefly, on purpose."
+
+A technician pressed the button. A control rod was pneumatically ejected from the core.
+
+There was a flash. The blue glow blazed to a blinding brilliance for about a hundredth of a second, then faded back to its steady glow. A bank of instruments registered a peak power of hundreds of megawatts, and a total energy release smaller than a bag of coal.
+
+"Where did it go?" said a student. "Why didn't it keep rising?"
+
+"The reactor shut itself down," said Idowu. "When the fuel heated up even slightly, two things happened. The uranium-238 resonances broadened, so more neutrons were absorbed instead of causing fission. And the hydrogen in this particular fuel became hotter, changing how neutrons slow down. Both effects push reactivity down, fast. The faster the power rises, the harder the reactor pushes back."
+
+One student wrote in her notebook: *Negative feedback = the reactor's own seatbelt.*
+
+**Science behind the story:**
+- Research reactors such as TRIGA-type designs can be "pulsed": reactivity is inserted quickly, power briefly peaks in the hundreds of megawatts, and then drops within milliseconds as the fuel heats up. The total energy is small, and fuel temperature stays within limits.
+- The shutdown comes from a strong prompt negative temperature coefficient. The Doppler broadening of U-238 resonances increases neutron capture as temperature rises (Bethe and Placzek's resonance theory, Section 10, paper 3), and in TRIGA fuel the zirconium hydride moderator also hardens the neutron spectrum as it heats.
+- Cherenkov radiation is the blue glow seen in water-filled reactor pools, produced when charged particles travel faster than the speed of light in water.
+- The university, professor, and students are fictional.
+
+---
+
+### 12.8 Four Hundred Meters Down
+
+*Connects to: Level 9 (waste), Section 2 (geology), Section 7 (waste debate), Innovation 9 (Section 11)*
+
+The cage dropped through darkness, and Heli tried not to think about how much rock was above her.
+
+She was a geologist, and she had spent eleven years on this site, a block of ancient granite in a country with long winters and a long memory. The tunnel they entered was cool and dry. At the bottom, carved into bedrock about 400 meters below the surface, a series of deposition tunnels waited.
+
+"Here's the design," said her colleague, Anders, tapping a diagram on his tablet. "The spent fuel sits in a cast-iron insert, inside a copper canister five centimeters thick. The canister goes in a hole, surrounded by bentonite clay. When the clay touches groundwater, it swells and seals, and it keeps water moving only by slow diffusion. Then the whole tunnel is backfilled."
+
+"Layers on layers," Heli said.
+
+"Barriers. The rock, the clay, the copper, the fuel itself. Any one of them could fail and the others would still hold."
+
+Heli thought about the oldest evidence for this idea. She had read about it as a student: a place in Gabon, in Africa, where about two billion years ago natural uranium deposits had spontaneously gone critical, run as natural reactors for hundreds of thousands of years, and left their waste behind. The fission products had barely moved from where they were made.
+
+"The Earth already did the experiment," she told Anders. "We're just trying to do it carefully."
+
+"For a hundred thousand years."
+
+"That's the idea."
+
+Above them, the first snow of the year was falling on the forest. Below them, the rock was perfectly silent.
+
+**Science behind the story:**
+- A leading repository concept (the KBS-3 design, used in Finland's Onkalo repository) places spent fuel in copper canisters with a cast-iron insert, surrounded by bentonite clay, in crystalline bedrock at roughly 400 to 500 meters depth. The goal is to isolate waste for on the order of 100,000 years.
+- Bentonite swells when wet and limits water flow. Copper resists corrosion in the oxygen-poor groundwater at depth. This is the "multiple barrier" concept, an application of defense in depth to waste (Level 8 and Level 9).
+- The Oklo natural reactors in Gabon operated roughly 1.7 to 2 billion years ago. Studies there show many fission products and plutonium stayed close to where they formed, and researchers use Oklo as a natural analog for waste behavior.
+- The site and characters are fictional. As Section 7 notes, finding sites where communities consent to repositories is as hard as the engineering.
+
+---
+
+### 12.9 The Hundred-Million-Degree Problem
+
+*Connects to: Level 2 (fusion), Level 10, Innovation 12 (Section 11), Section 9.6*
+
+"Plasma at one hundred and fifty million degrees," said the operator, reading it aloud like a weather report. "Confinement is holding."
+
+Priya sat in the control room of an experimental fusion device, her first night as a visiting graduate student. Through a window, she could see only the thick wall of the machine, a steel doughnut wrapped in superconducting magnets. Inside it, a ring of gas hotter than the center of the Sun was suspended in empty space.
+
+"Why so hot?" she asked. "The Sun does it at fifteen million."
+
+"The Sun has gravity and size on its side," the operator said. "We don't. To get deuterium and tritium nuclei to overcome their electrical repulsion and fuse, in a small machine on Earth, we need much higher temperatures and have to hold the plasma long enough, at high enough density. There's a rule of thumb for that, the Lawson criterion."
+
+"And what keeps it off the walls?"
+
+"Magnets. A plasma is charged particles, so it follows magnetic field lines. We bend them into a ring. If the plasma touches the wall, it cools almost instantly and the reaction stops."
+
+Priya's eyes widened. "So it can't run away like a fission reactor?"
+
+"Fusion is the opposite problem. It's hard to *keep* going. Nothing here can sustain a chain reaction. Lose control, and the plasma simply dies in a fraction of a second."
+
+On the display, a number ticked past: the fusion energy out compared with the heating energy in. It was still below one.
+
+"Not yet," said the operator. "But the physics works. Now we have to make it work as a power plant."
+
+**Science behind the story:**
+- Magnetic confinement fusion, as in a tokamak, uses magnetic fields to hold a plasma of deuterium and tritium at temperatures around 100 to 150 million °C. The deuterium–tritium reaction releases a 14.1 MeV neutron and a 3.5 MeV alpha particle (Level 2 and Level 10).
+- The Lawson criterion (Section 10, paper 15) sets a minimum combination of density, temperature, and confinement time for energy gain. The ratio of fusion power to heating power is called Q, and a power plant requires Q well above one (and a net gain for the whole plant, which is harder).
+- Fusion is not a self-propagating chain reaction like fission, so a loss of confinement ends the reaction. Challenges include sustaining burning plasma, breeding tritium (from lithium in a blanket), and building materials that withstand intense neutron bombardment (Innovation 12 and Innovation 8).
+- The device and characters are fictional.
+
+---
+
+### 12.10 Unit Two
+
+*Connects to: Section 3 (economics), Section 4 (construction), Innovation 2 (Section 11)*
+
+Naomi had been the construction manager on Unit One for six years, and she could list its problems in her sleep.
+
+The design had been only partly finished when the first concrete was poured. Drawings kept changing, so welders waited, steel was ordered twice, and finished work was torn out and redone. Every weld, every cable, and every pipe had to be documented to nuclear-grade standards, and the paperwork piled up behind the work. The crews were talented, but many had never built a nuclear plant before, and everyone was learning while the clock, and the interest on the loans, kept running.
+
+Unit One finally came online years behind schedule and well over budget.
+
+Now, on Unit Two, the same crews were back. The design was finished. The modules arrived in the order they were needed. A welder named Cormac installed a pipe assembly that had taken his team weeks the first time, and he finished it in a few days.
+
+"Same drawing," he said when Naomi walked by. "Same hands. I could do it blindfolded."
+
+"Please don't," she said, and he laughed.
+
+Naomi checked the dashboard. Labor hours per unit of work were far below Unit One. The inspection records were clean. Quality problems had dropped, and each one avoided saved days.
+
+Her phone buzzed: a message from the finance office asking why the schedule was holding. She typed a reply: *We finished the design first. We kept the crews together. We did the same job twice.*
+
+Then, after a moment, she added: *That's all it ever takes. It's just hard to do.*
+
+**Science behind the story:**
+- Nuclear construction costs are dominated by labor, materials, schedule, and financing (Section 3.1). Long schedules multiply financing costs because interest accrues on money already spent.
+- Reviews of the Vogtle project (Section 3.2) identified unfinished design at the start of construction, workforce inexperience, and quality-assurance problems as major sources of delay. The second unit there was reported to be completed faster and at lower cost than the first, consistent with a learning curve, though total costs remained very high.
+- Nuclear-grade quality assurance (10 CFR 50, Appendix B, Section 4.3) requires documented, traceable, inspected work, which adds cost but is central to safety.
+- Standardized fleets (Innovation 2) are the engineering and management strategy for capturing these learning effects, and whether this can happen in the U.S. is an open question (Section 7).
+- The plant, crew, and numbers are fictional and illustrative.
+
+---
+
+## 13. Where to Go Next
 
 - **Foundations:** Introductory physics, calculus, differential equations, and chemistry.
 - **Core texts (typical university sequence):** *Introduction to Nuclear Engineering* (Lamarsh and Baratta), *Nuclear Reactor Analysis* (Duderstadt and Hamilton), *Nuclear Systems* (Todreas and Kazimi), and *Fundamentals of Nuclear Science and Engineering* (Shultis and Faw).
@@ -858,7 +1172,7 @@ Sorted from nearest and easiest to most distant and difficult.
 
 ---
 
-## 13. Sources
+## 14. Sources
 
 Figures in this guide come from the following public sources (accessed December 2026). Verify current numbers before relying on them.
 
